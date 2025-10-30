@@ -1,1 +1,0 @@
-# Bilgisayar-m-h-giri-
